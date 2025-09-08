@@ -38,3 +38,7 @@ Idea:
 **Groq's Compound systems:**
 
 Built in tool integration for taking action and intelligently uses external tools, such as web search and code execution + base of powerful models.
+
+<TODO: Add FastMCP and @tool from Langchain>
+
+
